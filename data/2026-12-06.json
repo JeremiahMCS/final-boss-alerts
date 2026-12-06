@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-06",
+  "count": 30,
+  "items": [
+    {
+      "appid": "2272360",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+      "rank": 1
+    },
+    {
+      "appid": "4262460",
+      "name": "ROB RUN",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+      "rank": 2
+    },
+    {
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+      "rank": 3
+    },
+    {
+      "appid": "359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+      "rank": 4
+    },
+    {
+      "appid": "1799840",
+      "name": "Queen's Domain",
+      "price": "$15.99",
+      "url": "https://store.steampowered.com/app/1799840/Queens_Domain/",
+      "rank": 5
+    },
+    {
+      "appid": "1091500",
+      "name": "Cyberpunk 2077",
+      "price": "$17.99",
+      "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+      "rank": 6
+    },
+    {
+      "appid": "1752080",
+      "name": "HUNGER",
+      "price": "$35.95",
+      "url": "https://store.steampowered.com/app/1752080/HUNGER/",
+      "rank": 7
+    },
+    {
+      "appid": "1174180",
+      "name": "Red Dead Redemption 2",
+      "price": "$14.99",
+      "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+      "rank": 8
+    },
+    {
+      "appid": "1172470",
+      "name": "Apex Legends\u2122",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+      "rank": 9
+    },
+    {
+      "appid": "4435490",
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae 4",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/",
+      "rank": 10
+    },
+    {
+      "appid": "3393110",
+      "name": "AION 2",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/3393110/AION_2/",
+      "rank": 11
+    },
+    {
+      "appid": "230410",
+      "name": "Warframe",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/230410/Warframe/",
+      "rank": 12
+    },
+    {
+      "appid": "2916700",
+      "name": "Attack on Titan 3 / A.O.T. 3",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/",
+      "rank": 13
+    },
+    {
+      "appid": "2870790",
+      "name": "Dumpster Gang",
+      "price": "$8.49",
+      "url": "https://store.steampowered.com/app/2870790/Dumpster_Gang/",
+      "rank": 14
+    },
+    {
+      "appid": "1962663",
+      "name": "Call of Duty\u00ae: Warzone\u2122",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1962663/Call_of_Duty_Warzone/",
+      "rank": 15
+    },
+    {
+      "appid": "236390",
+      "name": "War Thunder",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/236390/War_Thunder/",
+      "rank": 16
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "price": "$33.32",
+      "url": "https://store.steampowered.com/app/2406770/Bodycam/",
+      "rank": 17
+    },
+    {
+      "appid": "552990",
+      "name": "World of Warships",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/552990/World_of_Warships/",
+      "rank": 18
+    },
+    {
+      "appid": "3240220",
+      "name": "Grand Theft Auto V Enhanced",
+      "price": "$19.79",
+      "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/",
+      "rank": 19
+    },
+    {
+      "appid": "381210",
+      "name": "Dead by Daylight",
+      "price": "$7.99",
+      "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+      "rank": 20
+    },
+    {
+      "appid": "3357650",
+      "name": "PRAGMATA",
+      "price": "$39.59",
+      "url": "https://store.steampowered.com/app/3357650/PRAGMATA/",
+      "rank": 21
+    },
+    {
+      "appid": "1144200",
+      "name": "Ready or Not",
+      "price": "$49.99",
+      "url": "https://store.steampowered.com/app/1144200/Ready_or_Not/",
+      "rank": 22
+    },
+    {
+      "appid": "5279840",
+      "name": "SCRAPSCRAP",
+      "price": "$6.39",
+      "url": "https://store.steampowered.com/app/5279840/SCRAPSCRAP/",
+      "rank": 23
+    },
+    {
+      "appid": "2947440",
+      "name": "SILENT HILL f",
+      "price": "$19.59",
+      "url": "https://store.steampowered.com/app/2947440/SILENT_HILL_f/",
+      "rank": 24
+    },
+    {
+      "appid": "3764200",
+      "name": "Resident Evil Requiem",
+      "price": "$39.89",
+      "url": "https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/",
+      "rank": 25
+    },
+    {
+      "appid": "1151340",
+      "name": "Fallout 76",
+      "price": "$7.99",
+      "url": "https://store.steampowered.com/app/1151340/Fallout_76/",
+      "rank": 26
+    },
+    {
+      "appid": "2138330",
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "price": "$17.99",
+      "url": "https://store.steampowered.com/app/2138330/Cyberpunk_2077_Phantom_Liberty/",
+      "rank": 27
+    },
+    {
+      "appid": "4314170",
+      "name": "Jibbers",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/4314170/Jibbers/",
+      "rank": 28
+    },
+    {
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "price": "Free / Unknown",
+      "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "rank": 29
+    },
+    {
+      "appid": "4162040",
+      "name": "Zenless Zone Zero",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/",
+      "rank": 30
+    }
+  ]
+}
