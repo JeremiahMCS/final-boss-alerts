@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-10",
+  "count": 30,
+  "items": [
+    {
+      "appid": "230410",
+      "name": "Warframe",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/230410/Warframe/",
+      "rank": 1
+    },
+    {
+      "appid": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "price": "$4.99",
+      "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/",
+      "rank": 2
+    },
+    {
+      "appid": "2272360",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+      "rank": 3
+    },
+    {
+      "appid": "1973530",
+      "name": "Limbus Company",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1973530/Limbus_Company/",
+      "rank": 4
+    },
+    {
+      "appid": "4262460",
+      "name": "ROB RUN",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+      "rank": 5
+    },
+    {
+      "appid": "3065800",
+      "name": "Marathon",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/3065800/Marathon/",
+      "rank": 6
+    },
+    {
+      "appid": "1361210",
+      "name": "Warhammer 40,000: Darktide",
+      "price": "$9.99",
+      "url": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
+      "rank": 7
+    },
+    {
+      "appid": "2916700",
+      "name": "Attack on Titan 3 / A.O.T. 3",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/",
+      "rank": 8
+    },
+    {
+      "appid": "1091500",
+      "name": "Cyberpunk 2077",
+      "price": "$17.99",
+      "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+      "rank": 9
+    },
+    {
+      "appid": "1401590",
+      "name": "Disney Dreamlight Valley",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/1401590/Disney_Dreamlight_Valley/",
+      "rank": 10
+    },
+    {
+      "appid": "4452700",
+      "name": "STAGE TOUR",
+      "price": "$35.99",
+      "url": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
+      "rank": 11
+    },
+    {
+      "appid": "359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+      "rank": 12
+    },
+    {
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "price": "$15.83",
+      "url": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/",
+      "rank": 13
+    },
+    {
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+      "rank": 14
+    },
+    {
+      "appid": "3393110",
+      "name": "AION 2",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/3393110/AION_2/",
+      "rank": 15
+    },
+    {
+      "appid": "2186680",
+      "name": "Warhammer 40,000: Rogue Trader",
+      "price": "$12.49",
+      "url": "https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/",
+      "rank": 16
+    },
+    {
+      "appid": "381210",
+      "name": "Dead by Daylight",
+      "price": "$7.99",
+      "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+      "rank": 17
+    },
+    {
+      "appid": "216150",
+      "name": "MapleStory",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/216150/MapleStory/",
+      "rank": 18
+    },
+    {
+      "appid": "333640",
+      "name": "Caves of Qud",
+      "price": "$23.99",
+      "url": "https://store.steampowered.com/app/333640/Caves_of_Qud/",
+      "rank": 19
+    },
+    {
+      "appid": "553850",
+      "name": "HELLDIVERS\u2122 2",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+      "rank": 20
+    },
+    {
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "price": "Free / Unknown",
+      "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "rank": 21
+    },
+    {
+      "appid": "5249200",
+      "name": "Caves of Qud: Diaspora",
+      "price": "$14.99",
+      "url": "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/",
+      "rank": 22
+    },
+    {
+      "appid": "5487230",
+      "name": "Warframe: Kullervo Prime Access - Weapons Pack",
+      "price": "$49.99",
+      "url": "https://store.steampowered.com/app/5487230/Warframe_Kullervo_Prime_Access_Weapons_Pack/",
+      "rank": 23
+    },
+    {
+      "appid": "4435490",
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae 4",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/",
+      "rank": 24
+    },
+    {
+      "appid": "1172470",
+      "name": "Apex Legends\u2122",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+      "rank": 25
+    },
+    {
+      "appid": "2138330",
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "price": "$17.99",
+      "url": "https://store.steampowered.com/app/2138330/Cyberpunk_2077_Phantom_Liberty/",
+      "rank": 26
+    },
+    {
+      "appid": "5487220",
+      "name": "Warframe: Kullervo Prime Access - Accessories Pack",
+      "price": "$49.99",
+      "url": "https://store.steampowered.com/app/5487220/Warframe_Kullervo_Prime_Access_Accessories_Pack/",
+      "rank": 27
+    },
+    {
+      "appid": "236390",
+      "name": "War Thunder",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/236390/War_Thunder/",
+      "rank": 28
+    },
+    {
+      "appid": "518790",
+      "name": "theHunter: Call of the Wild\u2122",
+      "price": "$2.99",
+      "url": "https://store.steampowered.com/app/518790/theHunter_Call_of_the_Wild/",
+      "rank": 29
+    },
+    {
+      "appid": "2958130",
+      "name": "Jurassic World Evolution 3",
+      "price": "$29.99",
+      "url": "https://store.steampowered.com/app/2958130/Jurassic_World_Evolution_3/",
+      "rank": 30
+    }
+  ]
+}
