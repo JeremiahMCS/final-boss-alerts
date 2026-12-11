@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-11",
+  "count": 30,
+  "items": [
+    {
+      "appid": "230410",
+      "name": "Warframe",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/230410/Warframe/",
+      "rank": 1
+    },
+    {
+      "appid": "381210",
+      "name": "Dead by Daylight",
+      "price": "$7.99",
+      "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+      "rank": 2
+    },
+    {
+      "appid": "2272360",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+      "rank": 3
+    },
+    {
+      "appid": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "price": "$4.99",
+      "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/",
+      "rank": 4
+    },
+    {
+      "appid": "4126040",
+      "name": "Aniimo",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4126040/Aniimo/",
+      "rank": 5
+    },
+    {
+      "appid": "2288340",
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "price": "$48.99",
+      "url": "https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/",
+      "rank": 6
+    },
+    {
+      "appid": "1888160",
+      "name": "ARMORED CORE\u2122 VI FIRES OF RUBICON\u2122",
+      "price": "$29.99",
+      "url": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+      "rank": 7
+    },
+    {
+      "appid": "4262460",
+      "name": "ROB RUN",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+      "rank": 8
+    },
+    {
+      "appid": "2399830",
+      "name": "ARK: Survival Ascended",
+      "price": "$11.24",
+      "url": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+      "rank": 9
+    },
+    {
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "price": "Free / Unknown",
+      "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "rank": 10
+    },
+    {
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "price": "$15.83",
+      "url": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/",
+      "rank": 11
+    },
+    {
+      "appid": "3065800",
+      "name": "Marathon",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/3065800/Marathon/",
+      "rank": 12
+    },
+    {
+      "appid": "359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+      "rank": 13
+    },
+    {
+      "appid": "1478500",
+      "name": "Big Walk",
+      "price": "$14.99",
+      "url": "https://store.steampowered.com/app/1478500/Big_Walk/",
+      "rank": 14
+    },
+    {
+      "appid": "3764200",
+      "name": "Resident Evil Requiem",
+      "price": "$39.89",
+      "url": "https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/",
+      "rank": 15
+    },
+    {
+      "appid": "1361210",
+      "name": "Warhammer 40,000: Darktide",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
+      "rank": 16
+    },
+    {
+      "appid": "3156770",
+      "name": "Witchfire",
+      "price": "$27.99",
+      "url": "https://store.steampowered.com/app/3156770/Witchfire/",
+      "rank": 17
+    },
+    {
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+      "rank": 18
+    },
+    {
+      "appid": "3393110",
+      "name": "AION 2",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/3393110/AION_2/",
+      "rank": 19
+    },
+    {
+      "appid": "996580",
+      "name": "Spyro\u2122 Reignited Trilogy",
+      "price": "$3.99",
+      "url": "https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/",
+      "rank": 20
+    },
+    {
+      "appid": "8870",
+      "name": "BioShock Infinite: Legacy Edition",
+      "price": "$7.00",
+      "url": "https://store.steampowered.com/app/8870/BioShock_Infinite_Legacy_Edition/",
+      "rank": 21
+    },
+    {
+      "appid": "1384160",
+      "name": "GUILTY GEAR -STRIVE-",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/1384160/GUILTY_GEAR_STRIVE/",
+      "rank": 22
+    },
+    {
+      "appid": "3564740",
+      "name": "Where Winds Meet",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/3564740/Where_Winds_Meet/",
+      "rank": 23
+    },
+    {
+      "appid": "4452700",
+      "name": "STAGE TOUR",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
+      "rank": 24
+    },
+    {
+      "appid": "3768760",
+      "name": "007 First Light",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/3768760/007_First_Light/",
+      "rank": 25
+    },
+    {
+      "appid": "2916700",
+      "name": "Attack on Titan 3 / A.O.T. 3",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/",
+      "rank": 26
+    },
+    {
+      "appid": "1091500",
+      "name": "Cyberpunk 2077",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+      "rank": 27
+    },
+    {
+      "appid": "4245560",
+      "name": "Spyro\u2122: A Realm Beyond",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/4245560/Spyro_A_Realm_Beyond/",
+      "rank": 28
+    },
+    {
+      "appid": "1973530",
+      "name": "Limbus Company",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1973530/Limbus_Company/",
+      "rank": 29
+    },
+    {
+      "appid": "4115450",
+      "name": "Phantom Blade Zero",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+      "rank": 30
+    }
+  ]
+}
