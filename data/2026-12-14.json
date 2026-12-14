@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-14",
+  "count": 30,
+  "items": [
+    {
+      "appid": "2694490",
+      "name": "Path of Exile 2",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+      "rank": 1
+    },
+    {
+      "appid": "230410",
+      "name": "Warframe",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/230410/Warframe/",
+      "rank": 2
+    },
+    {
+      "appid": "2272360",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "price": "$59.99",
+      "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+      "rank": 3
+    },
+    {
+      "appid": "4262460",
+      "name": "ROB RUN",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+      "rank": 4
+    },
+    {
+      "appid": "5275590",
+      "name": "Dirt Town",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+      "rank": 5
+    },
+    {
+      "appid": "3156770",
+      "name": "Witchfire",
+      "price": "$27.99",
+      "url": "https://store.steampowered.com/app/3156770/Witchfire/",
+      "rank": 6
+    },
+    {
+      "appid": "359550",
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+      "rank": 7
+    },
+    {
+      "appid": "4150720",
+      "name": "Drunken Goddess Reflux",
+      "price": "$4.99",
+      "url": "https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/",
+      "rank": 8
+    },
+    {
+      "appid": "3797790",
+      "name": "Abyssal Lapidary",
+      "price": "$15.83",
+      "url": "https://store.steampowered.com/app/3797790/Abyssal_Lapidary/",
+      "rank": 9
+    },
+    {
+      "appid": "381210",
+      "name": "Dead by Daylight",
+      "price": "$7.99",
+      "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+      "rank": 10
+    },
+    {
+      "appid": "1888160",
+      "name": "ARMORED CORE\u2122 VI FIRES OF RUBICON\u2122",
+      "price": "$29.99",
+      "url": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+      "rank": 11
+    },
+    {
+      "appid": "3065800",
+      "name": "Marathon",
+      "price": "$19.99",
+      "url": "https://store.steampowered.com/app/3065800/Marathon/",
+      "rank": 12
+    },
+    {
+      "appid": "2288340",
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "price": "$48.99",
+      "url": "https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/",
+      "rank": 13
+    },
+    {
+      "appid": "4435490",
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae 4",
+      "price": "$69.99",
+      "url": "https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/",
+      "rank": 14
+    },
+    {
+      "appid": "3393110",
+      "name": "AION 2",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/3393110/AION_2/",
+      "rank": 15
+    },
+    {
+      "appid": "3764200",
+      "name": "Resident Evil Requiem",
+      "price": "$39.89",
+      "url": "https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/",
+      "rank": 16
+    },
+    {
+      "appid": "2399830",
+      "name": "ARK: Survival Ascended",
+      "price": "$11.24",
+      "url": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+      "rank": 17
+    },
+    {
+      "appid": "1476970",
+      "name": "IdleOn - The Incremental MMO",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1476970/IdleOn_The_Incremental_MMO/",
+      "rank": 18
+    },
+    {
+      "appid": "8870",
+      "name": "BioShock Infinite: Legacy Edition",
+      "price": "$7.00",
+      "url": "https://store.steampowered.com/app/8870/BioShock_Infinite_Legacy_Edition/",
+      "rank": 19
+    },
+    {
+      "appid": "236390",
+      "name": "War Thunder",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/236390/War_Thunder/",
+      "rank": 20
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "price": "$33.32",
+      "url": "https://store.steampowered.com/app/2406770/Bodycam/",
+      "rank": 21
+    },
+    {
+      "appid": "1172470",
+      "name": "Apex Legends\u2122",
+      "price": "Free",
+      "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+      "rank": 22
+    },
+    {
+      "appid": "1361210",
+      "name": "Warhammer 40,000: Darktide",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
+      "rank": 23
+    },
+    {
+      "appid": "553850",
+      "name": "HELLDIVERS\u2122 2",
+      "price": "$39.99",
+      "url": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+      "rank": 24
+    },
+    {
+      "appid": "996580",
+      "name": "Spyro\u2122 Reignited Trilogy",
+      "price": "$3.99",
+      "url": "https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/",
+      "rank": 25
+    },
+    {
+      "appid": "361420",
+      "name": "ASTRONEER",
+      "price": "$2.99",
+      "url": "https://store.steampowered.com/app/361420/ASTRONEER/",
+      "rank": 26
+    },
+    {
+      "appid": "2870790",
+      "name": "Dumpster Gang",
+      "price": "$8.49",
+      "url": "https://store.steampowered.com/app/2870790/Dumpster_Gang/",
+      "rank": 27
+    },
+    {
+      "appid": "2246340",
+      "name": "Monster Hunter Wilds",
+      "price": "$29.99",
+      "url": "https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/",
+      "rank": 28
+    },
+    {
+      "appid": "1752080",
+      "name": "HUNGER",
+      "price": "$35.95",
+      "url": "https://store.steampowered.com/app/1752080/HUNGER/",
+      "rank": 29
+    },
+    {
+      "appid": "3751950",
+      "name": "Assassin's Creed Black Flag Resynced",
+      "price": "$44.99",
+      "url": "https://store.steampowered.com/app/3751950/Assassins_Creed_Black_Flag_Resynced/",
+      "rank": 30
+    }
+  ]
+}
